@@ -1,0 +1,7 @@
+{
+  "permissions": {
+    "allow": [
+      "PowerShell(cd D:\\\\secound_tearm_year_3\\\\Uni\\\\Projects\\\\RAPython\\\\student-management-system; $h = @{\"Content-Type\"=\"application/json\"}; $b = '{\"email\":\"admin@uni.edu\",\"password\":\"admin123\"}'; $r = Invoke-WebRequest -Uri \"http://localhost:8000/auth/login\" -Method POST -Headers $h -Body $b -UseBasicParsing; $data = $r.Content | ConvertFrom-Json; Write-Host \"Login status:\" $r.StatusCode; Write-Host \"Role:\" $data.user.role; $global:token = $data.access_token; Write-Host \"Token acquired: YES\")"
+    ]
+  }
+}
